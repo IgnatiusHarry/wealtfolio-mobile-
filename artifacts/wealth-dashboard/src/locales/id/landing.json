@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "WealthFolio | Intelijen keuangan bergaya Bloomberg",
+    "description": "Platform intelijen kekayaan yang padat dan institusional untuk pemantauan portofolio, input transaksi, dan dukungan keputusan berbasis AI."
+  },
+  "hero": {
+    "eyebrow": "Intelijen kekayaan kelas institusi",
+    "title": "Ubah dashboard yang berisik menjadi operasi keuangan yang siap diputuskan.",
+    "subtitle": "WealthFolio mengubah saldo, holdings, dan transaksi menjadi command surface hidup dengan analitik portofolio, insight AI, dan input Telegram.",
+    "primaryCta": "Buka login",
+    "secondaryCta": "Lihat alur Telegram"
+  },
+  "metrics": [
+    { "label": "Tampilan portofolio", "value": "Live" },
+    { "label": "Input transaksi", "value": "Natural language" },
+    { "label": "Cakupan AI", "value": "Insight + aksi" },
+    { "label": "Model deployment", "value": "Siap SaaS" }
+  ],
+  "features": [
+    {
+      "title": "Permukaan pasar yang padat",
+      "description": "Pantau holdings, cash, alokasi, dan performa dalam satu layout dengan sinyal tinggi."
+    },
+    {
+      "title": "Lapisan input Telegram",
+      "description": "Catat pengeluaran, pemasukan, beli, dan jual dari pesan singkat natural language."
+    },
+    {
+      "title": "AI untuk keputusan",
+      "description": "Ubah event keuangan mentah menjadi aksi dengan guidance AI yang kontekstual."
+    },
+    {
+      "title": "Fondasi multi-tenant",
+      "description": "Struktur platform disiapkan untuk isolasi pengguna, role, dan tier subscription di masa depan."
+    }
+  ],
+  "telegram": {
+    "title": "Telegram menjadi jalur cepat",
+    "description": "Hubungkan bot, kirim /start dengan kode sementara, lalu catat transaksi tanpa membuka dashboard.",
+    "highlights": [
+      "Kode pairing berumur pendek",
+      "Validasi webhook",
+      "Log pesan terdeduplikasi",
+      "Parser transaksi natural language"
+    ]
+  },
+  "cta": {
+    "title": "Siap bekerja seperti research desk kecil?",
+    "description": "Buka layar login, atau sambungkan Telegram ke workflow Anda dan mulai menangkap data di tempat terjadinya.",
+    "primary": "Ke login",
+    "secondary": "Buka dashboard"
+  }
+}

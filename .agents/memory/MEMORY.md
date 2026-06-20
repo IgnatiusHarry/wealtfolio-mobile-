@@ -1,0 +1,3 @@
+- [OpenRouter audio (STT)](openrouter-audio.md) — no STT endpoint; use multimodal Gemini chat-completions with input_audio; only wav/mp3 accepted, not m4a.
+- [Express route-scoped body limits](express-body-limit-scoping.md) — global express.json runs before route parsers, so a per-route large limit needs the global parser skipped for that path.
+- [expo-audio WAV recording](expo-audio-wav.md) — iOS records WAV via LINEARPCM; Android MediaRecorder can't emit WAV (falls back to m4a).

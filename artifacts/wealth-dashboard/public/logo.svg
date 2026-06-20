@@ -1,0 +1,15 @@
+<svg width="350" height="120" viewBox="0 0 350 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Q icon -->
+  <rect x="10" y="15" width="65" height="65" rx="14" fill="none" stroke="currentColor" stroke-width="2" opacity="0.8"/>
+  <text x="42" y="64" text-anchor="middle"
+        font-family="'Inter','Helvetica Neue',sans-serif"
+        font-size="40" font-weight="800" fill="currentColor">Q</text>
+
+  <!-- WEALTHFOLIO -->
+  <text x="90" y="63" font-family="'Inter','Helvetica Neue',sans-serif"
+        font-size="42" font-weight="800" letter-spacing="3" fill="currentColor">WEALTHFOLIO</text>
+
+  <!-- tagline -->
+  <text x="92" y="85" font-family="'JetBrains Mono',monospace"
+        font-size="9" letter-spacing="3" fill="currentColor" opacity="0.5">QUANTITATIVE PORTFOLIO MANAGEMENT</text>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "WealthFolio | Bloomberg-style financial intelligence",
+    "description": "A dense, institutional-grade wealth intelligence platform for portfolio oversight, transaction capture, and AI-guided decision support."
+  },
+  "hero": {
+    "eyebrow": "Institutional-grade wealth intelligence",
+    "title": "Move from dashboard noise to decision-grade financial operations.",
+    "subtitle": "WealthFolio turns balances, holdings, and transactions into a live command surface with portfolio analytics, AI insights, and Telegram capture.",
+    "primaryCta": "Open login",
+    "secondaryCta": "See Telegram workflow"
+  },
+  "metrics": [
+    { "label": "Portfolio view", "value": "Live" },
+    { "label": "Transaction capture", "value": "Natural language" },
+    { "label": "AI coverage", "value": "Insights + actions" },
+    { "label": "Deployment model", "value": "SaaS-ready" }
+  ],
+  "features": [
+    {
+      "title": "Dense market surface",
+      "description": "Track holdings, cash, allocation, and performance from a single high-signal layout."
+    },
+    {
+      "title": "Telegram input layer",
+      "description": "Capture expenses, income, buys, and sells from short natural-language messages."
+    },
+    {
+      "title": "AI decision support",
+      "description": "Turn raw financial events into actions with contextual AI guidance."
+    },
+    {
+      "title": "Multi-tenant foundation",
+      "description": "The platform is structured for future user isolation, roles, and subscription tiers."
+    }
+  ],
+  "telegram": {
+    "title": "Telegram becomes the fast lane",
+    "description": "Link a bot, send /start with a temporary code, then record transactions without opening the dashboard.",
+    "highlights": [
+      "Short-lived pairing code",
+      "Webhook validation",
+      "Deduplicated message log",
+      "Natural-language transaction parser"
+    ]
+  },
+  "cta": {
+    "title": "Ready to operate like a small research desk?",
+    "description": "Open the login screen, or wire Telegram into your workflow and start capturing data where it happens.",
+    "primary": "Go to login",
+    "secondary": "Open dashboard"
+  }
+}
